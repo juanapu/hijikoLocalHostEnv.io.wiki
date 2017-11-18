@@ -1,6 +1,6 @@
 Welcome to the hijikoLocalHostEnv.io wiki!
 
-* Envornment:  
+*  Envornment:  
 * host: localhost
 * package tool: webpack
 * template: hogan
@@ -11,6 +11,6 @@ Welcome to the hijikoLocalHostEnv.io wiki!
 * 3) icon : fontawesome
 * 4) auto login: js.cookie.js
 * 5) pagination styling: jquery.twbsPagination.min.js
-6） password encryption: jquery-base64
+* 6） password encryption: jquery-base64
 
 
